@@ -31,9 +31,9 @@ return certificates[certHash];
 ```
 # Expected Output:
 
-<img width="1917" height="1198" alt="Screenshot 2026-11-04 135029" src="https://github.com/user-attachments/assets/2b1ff712-cda7-4b59-967d-b7b2410287b2" />
+<img width="1917" height="1055" alt="image" src="https://github.com/user-attachments/assets/6995b3a0-98f4-48cb-affb-34961adb2af2" />
 
-<img width="847" height="340" alt="Screenshot 2026-11-04 135516" src="https://github.com/user-attachments/assets/d5632aa1-d4f5-47ea-90f2-8e43c1792d67" />
+<img width="1917" height="1052" alt="image" src="https://github.com/user-attachments/assets/9d11d511-f265-434b-884f-93b049727d98" />
 
 
 # Result:
